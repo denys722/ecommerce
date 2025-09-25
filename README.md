@@ -20,18 +20,8 @@ Fullstack Next.js E-commerce
 - Sentry
 - Yup
 
-## Screenshots 📸
-
 <br>
 
-<br>
-
-
-<br>
-
-## Code Example/Issues 🔍
-
-If you have any issues, please let me know in the issues section or directly to olafsulich@gmail.com
 
 ## Installation 💾
 
